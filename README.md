@@ -1,16 +1,21 @@
-## Hi there 👋
+# Salut! Sunt [Bianca Dinu]
 
-<!--
-**Bianca-Dinu/Bianca-Dinu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student in anul II la **UPG/ Specializarea Informatica**, pasionat de dezvoltarea software si algoritmica
 
-Here are some ideas to get you started:
+## Tehnologii si limbaje
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Limbaje:** SQL, C++, C, Java
+* **Tehnologii:** Git, GitHub, Code::Blocks, Linux, VS Code
+* **Concepte:** Structuri de date si algoritmi, Programare orientata pe obiecte
+
+## Educatie
+* **2025-Prezent:** Studii de Licenta in Informatica, **UPG Ploiesti**
+* **2021-2025:** Colegiul National *Alexandru Ioan Cuza*-Profil *Stiinte ale Naturii*
+
+##Proiecte Principale
+1. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigmacd orientata pe obiecte.
+
+##Contact
+* **email:**bianca.dinu0206@gmail.com
+* **LinkedIn:** [linkedin.com/in/Bianca-Dinu](https://linkedin.com)
+
