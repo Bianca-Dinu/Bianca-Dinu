@@ -17,6 +17,6 @@ Student in anul II la **UPG/ Specializarea Informatica**, pasionat de dezvoltare
 2. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigmacd orientata pe obiecte.
 
 ## Contact
-* **email:**bianca.dinu0206@gmail.com
+* **email:** bianca.dinu0206@gmail.com
 * **LinkedIn:** [linkedin.com/in/Bianca-Dinu](https://linkedin.com)
 
