@@ -12,11 +12,11 @@ Student in anul II la **UPG/ Specializarea Informatica**, pasionat de dezvoltare
 * **2025-Prezent:** Studii de Licenta in Informatica, **UPG Ploiesti**
 * **2021-2025:** Colegiul National *Alexandru Ioan Cuza*-Profil *Stiinte ale Naturii*
 
-##Proiecte Principale
+## Proiecte Principale
 1. **[Verificarea apartenentei unui nr. la un interval (C)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**- Aplicatie in consola cu lista simplu inlantuita
 2. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigmacd orientata pe obiecte.
 
-##Contact
+## Contact
 * **email:**bianca.dinu0206@gmail.com
 * **LinkedIn:** [linkedin.com/in/Bianca-Dinu](https://linkedin.com)
 
