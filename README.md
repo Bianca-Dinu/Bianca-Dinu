@@ -14,7 +14,7 @@ Student in anul II la **UPG/ Specializarea Informatica**, pasionat de dezvoltare
 
 ## Proiecte Principale
 1. **[Verificarea apartenentei unui nr. la un interval (C)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**- Aplicatie in consola cu lista simplu inlantuita
-2. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigmacd orientata pe obiecte.
+2. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigma orientata pe obiecte.
 
 ## Contact
 * **email:** bianca.dinu0206@gmail.com
