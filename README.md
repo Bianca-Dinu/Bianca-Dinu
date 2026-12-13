@@ -13,7 +13,7 @@ Student in anul II la **UPG/ Specializarea Informatica**, pasionat de dezvoltare
 * **2021-2025:** Colegiul National *Alexandru Ioan Cuza*-Profil *Stiinte ale Naturii*
 
 ##Proiecte Principale
-1. **[Inserarea unui nod intr-o LDI (C)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**- Aplicatie in consola
+1. **[Verificarea apartenentei unui nr. la un interval (C)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**- Aplicatie in consola cu lista simplu inlantuita
 2. **[Ghid Turistic (Java)](https://github.com/Bianca-Dinu/portofoliu-proiecte)**-Aplicatie cu paradigmacd orientata pe obiecte.
 
 ##Contact
